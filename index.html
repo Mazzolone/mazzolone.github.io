@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>👑 EDSON VYRON IRCHATE | Official</title>
-<meta name="description" content="Website oficial de Edson Vyron Irchate, criador de conteúdo e desenvolvedor digital.">
+<meta name="description" content="Website oficial de Edson Vyron Irchate. Criatividade, tecnologia e entretenimento.">
 <meta name="author" content="Edson Vyron Irchate">
 <meta name="theme-color" content="#080808">
 
@@ -17,11 +17,13 @@
   box-sizing: border-box;
 }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   background: #080808;
-  color: #fff;
+  color: white;
   font-family: Arial, sans-serif;
   line-height: 1.6;
 }
@@ -69,9 +71,12 @@ nav a {
   text-decoration: none;
   color: #ddd;
   font-size: 13px;
+  transition: .3s;
 }
 
-nav a:hover { color: var(--gold); }
+nav a:hover {
+  color: var(--gold);
+}
 
 .hero {
   min-height: 570px;
@@ -160,7 +165,9 @@ section {
   margin-bottom: 10px;
 }
 
-.card p { color: #bbb; }
+.card p {
+  color: #bbb;
+}
 
 .profile {
   text-align: center;
@@ -180,6 +187,15 @@ section {
   font-size: 42px;
   font-weight: bold;
   box-shadow: 0 0 30px #d6ad5530;
+  overflow: hidden;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
 }
 
 .gallery {
@@ -204,9 +220,10 @@ section {
 
 .photo img {
   width: 100%;
-  height: 100%;
+  height: 180px;
   object-fit: cover;
   border-radius: 12px;
+  display: block;
 }
 
 .projects {
@@ -220,6 +237,12 @@ section {
   border: 1px solid #40331d;
   padding: 22px;
   border-radius: 15px;
+  transition: .3s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
 }
 
 .project span {
@@ -249,10 +272,12 @@ section {
   border: 1px solid #715a2e;
   border-radius: 25px;
   padding: 12px 20px;
+  transition: .3s;
 }
 
 .socials a:hover {
   background: #332713;
+  transform: translateY(-3px);
 }
 
 footer {
@@ -263,14 +288,34 @@ footer {
   font-size: 12px;
 }
 
-footer strong { color: var(--gold); }
+footer strong {
+  color: var(--gold);
+}
 
 @media (max-width: 500px) {
-  nav { gap: 13px; }
-  nav a { font-size: 12px; }
-  .gallery { grid-template-columns: 1fr 1fr; }
-  .photo { min-height: 140px; }
-  section { padding: 48px 15px; }
+  nav {
+    gap: 13px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .photo {
+    min-height: 140px;
+  }
+
+  .photo img {
+    height: 140px;
+  }
+
+  section {
+    padding: 48px 15px;
+  }
 }
 </style>
 </head>
@@ -295,56 +340,83 @@ footer strong { color: var(--gold); }
 <div class="hero" id="inicio">
   <div class="crown">👑</div>
   <div class="tag">WELCOME TO MY WORLD</div>
+
   <h1>EDSON VYRON<br>IRCHATE</h1>
-  <p>Criatividade, tecnologia e entretenimento.
-     Bem-vindo ao meu espaço oficial.</p>
+
+  <p>
+    Criatividade, tecnologia e entretenimento.
+    Bem-vindo ao meu espaço oficial.
+  </p>
+
   <a href="#sobre" class="btn">CONHECER-ME</a>
 </div>
 
 <section id="sobre">
+
   <div class="section-title">
     <h2>Sobre mim</h2>
     <p>Conhece a identidade EDSON VYRON</p>
   </div>
 
   <div class="card profile">
+
     <div class="avatar">
-  <img src="edson.jpg" alt="Edson Vyron">
-</div>
+      <img src="./edson.jpg" alt="Fotografia de Edson Vyron">
+    </div>
+
     <h3>EDSON VYRON 004</h3>
+
     <p>
       Sou Edson Vyron Irchate, criador de conteúdo
       e apaixonado por tecnologia e desenvolvimento digital.
       Este é o meu espaço oficial para apresentar
       a minha identidade, conteúdos e projetos.
     </p>
+
     <p style="margin-top:15px">
       🇲🇿 Moçambique · 🇧🇷 Brasil
     </p>
+
   </div>
 </section>
 
 <section id="galeria">
+
   <div class="section-title">
     <h2>Minha galeria</h2>
     <p>Momentos e fotografias de Edson Vyron</p>
   </div>
 
   <div class="gallery">
-    <div class="photo">📸<br>Fotografia 01</div>
-    <div class="photo">📸<br>Fotografia 02</div>
-    <div class="photo">📸<br>Fotografia 03</div>
-    <div class="photo">📸<br>Fotografia 04</div>
+
+    <div class="photo">
+      <img src="./edson.jpg" alt="Edson Vyron - Fotografia 1">
+    </div>
+
+    <div class="photo">
+      <img src="./edson.jpg" alt="Edson Vyron - Fotografia 2">
+    </div>
+
+    <div class="photo">
+      <img src="./edson.jpg" alt="Edson Vyron - Fotografia 3">
+    </div>
+
+    <div class="photo">
+      <img src="./edson.jpg" alt="Edson Vyron - Fotografia 4">
+    </div>
+
   </div>
 </section>
 
 <section id="projetos">
+
   <div class="section-title">
     <h2>Meus projetos</h2>
     <p>Ideias e criação digital</p>
   </div>
 
   <div class="projects">
+
     <div class="project">
       <span>💰</span>
       <h3>EDSON RENDA</h3>
@@ -368,21 +440,25 @@ footer strong { color: var(--gold); }
       <h3>EDSON MÚSICA</h3>
       <p>Projeto dedicado à música.</p>
     </div>
+
   </div>
 </section>
 
 <section id="redes">
+
   <div class="section-title">
     <h2>Encontra-me</h2>
     <p>Acompanha os meus conteúdos e projetos</p>
   </div>
 
   <div class="socials">
+
     <a href="https://www.tiktok.com/@edsonvyron004"
        target="_blank" rel="noopener">TikTok</a>
 
     <a href="https://github.com/edsonirchate004-dotcom"
        target="_blank" rel="noopener">GitHub</a>
+
   </div>
 </section>
 
