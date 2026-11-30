@@ -4,117 +4,393 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Site oficial de Edson Vyron Irchate. Criador de conteúdo e desenvolvedor digital.">
+
+<title>👑 EDSON VYRON IRCHATE | Official</title>
+<meta name="description" content="Website oficial de Edson Vyron Irchate, criador de conteúdo e desenvolvedor digital.">
 <meta name="author" content="Edson Vyron Irchate">
-<title>👑 EDSON VYRON | OFFICIAL</title>
+<meta name="theme-color" content="#080808">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{
- background:#080808;
- color:#fff;
- font-family:Arial,sans-serif;
- line-height:1.6;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-header{
- padding:25px 15px;
- text-align:center;
- border-bottom:1px solid #9d792b;
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #080808;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
 }
-.logo{color:#e8bd55;font-size:29px;font-weight:bold}
-header p{color:#aaa;letter-spacing:4px;font-size:12px}
-nav{
- display:flex;justify-content:center;gap:20px;
- flex-wrap:wrap;padding:18px 10px;
+
+:root {
+  --gold: #d6ad55;
+  --gold-light: #f5d98b;
+  --muted: #aaa;
+  --panel: #151515;
 }
-nav a{color:#e8bd55;text-decoration:none;font-size:14px}
-.hero{
- min-height:65vh;
- display:flex;flex-direction:column;
- align-items:center;justify-content:center;
- text-align:center;padding:35px 20px;
- background:radial-gradient(ellipse,#29200e,#080808 70%);
+
+header {
+  padding: 22px 15px;
+  text-align: center;
+  border-bottom: 1px solid #49391c;
 }
-.crown{font-size:65px}
-.hero h1{font-size:clamp(30px,7vw,48px);color:#e8bd55}
-.hero p{color:#ccc;margin:12px 0 25px}
-.btn{
- display:inline-block;padding:12px 25px;
- background:#d6aa42;color:#080808;
- text-decoration:none;border-radius:25px;font-weight:bold;
+
+.logo {
+  color: var(--gold);
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: 2px;
 }
-section{padding:45px 20px;max-width:850px;margin:auto}
-h2{color:#e8bd55;margin-bottom:18px}
-.card{
- background:#151515;border:1px solid #40331b;
- border-radius:14px;padding:22px;margin-top:15px;
+
+header small {
+  color: #aaa;
+  letter-spacing: 5px;
+  font-size: 10px;
 }
-.social{display:inline-block;color:#e8bd55;margin:8px 12px 0 0}
-footer{
- text-align:center;padding:25px;
- border-top:1px solid #40331b;color:#888;font-size:13px
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  flex-wrap: wrap;
+  padding: 17px 10px;
+  background: #101010;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #282014;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ddd;
+  font-size: 13px;
+}
+
+nav a:hover { color: var(--gold); }
+
+.hero {
+  min-height: 570px;
+  padding: 70px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at center, #382b14 0%, #15110b 38%, #080808 75%);
+}
+
+.crown {
+  font-size: 65px;
+  margin-bottom: 10px;
+}
+
+.hero .tag {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 5px;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 8vw, 58px);
+  line-height: 1.15;
+  color: var(--gold-light);
+  text-shadow: 0 0 25px #a77c3030;
+}
+
+.hero p {
+  color: #ccc;
+  margin: 18px 0 28px;
+  max-width: 500px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: linear-gradient(120deg, #a77b2c, #f1d58b);
+  color: #080808;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 25px #d6ad5540;
+}
+
+section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 65px 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  color: var(--gold);
+  font-size: 27px;
+}
+
+.section-title p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid #3b301e;
+  padding: 24px;
+  border-radius: 16px;
+  margin-bottom: 18px;
+}
+
+.card h3 {
+  color: var(--gold-light);
+  margin-bottom: 10px;
+}
+
+.card p { color: #bbb; }
+
+.profile {
+  text-align: center;
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid var(--gold);
+  background: linear-gradient(145deg, #3b2c13, #111);
+  color: var(--gold-light);
+  font-size: 42px;
+  font-weight: bold;
+  box-shadow: 0 0 30px #d6ad5530;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.photo {
+  min-height: 180px;
+  border: 1px solid #574421;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #211a0d, #101010);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 15px;
+  color: var(--gold);
+  overflow: hidden;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.project {
+  background: #151515;
+  border: 1px solid #40331d;
+  padding: 22px;
+  border-radius: 15px;
+}
+
+.project span {
+  font-size: 30px;
+}
+
+.project h3 {
+  color: var(--gold);
+  margin: 10px 0;
+}
+
+.project p {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.socials a {
+  text-decoration: none;
+  color: var(--gold-light);
+  border: 1px solid #715a2e;
+  border-radius: 25px;
+  padding: 12px 20px;
+}
+
+.socials a:hover {
+  background: #332713;
+}
+
+footer {
+  border-top: 1px solid #40331d;
+  padding: 30px 15px;
+  text-align: center;
+  color: #888;
+  font-size: 12px;
+}
+
+footer strong { color: var(--gold); }
+
+@media (max-width: 500px) {
+  nav { gap: 13px; }
+  nav a { font-size: 12px; }
+  .gallery { grid-template-columns: 1fr 1fr; }
+  .photo { min-height: 140px; }
+  section { padding: 48px 15px; }
 }
 </style>
 </head>
 
 <body>
+
 <header>
- <div class="logo">👑 EDSON VYRON</div>
- <p>OFFICIAL WEBSITE</p>
+  <div class="logo">👑 EDSON VYRON</div>
+  <small>OFFICIAL WEBSITE</small>
 </header>
 
 <nav>
- <a href="#inicio">Início</a>
- <a href="#sobre">Sobre</a>
- <a href="#projetos">Projetos</a>
- <a href="#redes">Redes sociais</a>
+  <a href="#inicio">Início</a>
+  <a href="#sobre">Biografia</a>
+  <a href="#galeria">Galeria</a>
+  <a href="#projetos">Projetos</a>
+  <a href="#redes">Redes</a>
 </nav>
 
 <main>
-<section class="hero" id="inicio">
- <div class="crown">👑</div>
- <h1>EDSON VYRON IRCHATE</h1>
- <p>Criador de conteúdo • Desenvolvedor digital</p>
- <a class="btn" href="#sobre">Conhecer a minha história</a>
-</section>
+
+<div class="hero" id="inicio">
+  <div class="crown">👑</div>
+  <div class="tag">WELCOME TO MY WORLD</div>
+  <h1>EDSON VYRON<br>IRCHATE</h1>
+  <p>Criatividade, tecnologia e entretenimento.
+     Bem-vindo ao meu espaço oficial.</p>
+  <a href="#sobre" class="btn">CONHECER-ME</a>
+</div>
 
 <section id="sobre">
- <h2>Sobre mim</h2>
- <div class="card">
-  <p>Bem-vindo ao meu espaço oficial!</p>
-  <p>Sou Edson Vyron Irchate, conhecido como Edson Vyron 004.</p>
-  <p>Moçambique 🇲🇿 × Brasil 🇧🇷</p>
-  <p>Este é o meu espaço para apresentar conteúdos, ideias e projetos digitais.</p>
- </div>
+  <div class="section-title">
+    <h2>Sobre mim</h2>
+    <p>Conhece a identidade EDSON VYRON</p>
+  </div>
+
+  <div class="card profile">
+    <div class="avatar">EV</div>
+    <h3>EDSON VYRON 004</h3>
+    <p>
+      Sou Edson Vyron Irchate, criador de conteúdo
+      e apaixonado por tecnologia e desenvolvimento digital.
+      Este é o meu espaço oficial para apresentar
+      a minha identidade, conteúdos e projetos.
+    </p>
+    <p style="margin-top:15px">
+      🇲🇿 Moçambique · 🇧🇷 Brasil
+    </p>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="section-title">
+    <h2>Minha galeria</h2>
+    <p>Momentos e fotografias de Edson Vyron</p>
+  </div>
+
+  <div class="gallery">
+    <div class="photo">📸<br>Fotografia 01</div>
+    <div class="photo">📸<br>Fotografia 02</div>
+    <div class="photo">📸<br>Fotografia 03</div>
+    <div class="photo">📸<br>Fotografia 04</div>
+  </div>
 </section>
 
 <section id="projetos">
- <h2>Os meus projetos</h2>
- <div class="card">
-  <h3>EDSON RENDA</h3>
-  <p>Projeto de plataforma digital.</p>
- </div>
- <div class="card">
-  <h3>CineMov Edson</h3>
-  <p>Projeto de entretenimento digital.</p>
- </div>
- <div class="card">
-  <h3>JARVIS EDSON</h3>
-  <p>Projeto de assistente inteligente.</p>
- </div>
+  <div class="section-title">
+    <h2>Meus projetos</h2>
+    <p>Ideias e criação digital</p>
+  </div>
+
+  <div class="projects">
+    <div class="project">
+      <span>💰</span>
+      <h3>EDSON RENDA</h3>
+      <p>Projeto de plataforma digital.</p>
+    </div>
+
+    <div class="project">
+      <span>🎬</span>
+      <h3>CineMov Edson</h3>
+      <p>Projeto de entretenimento digital.</p>
+    </div>
+
+    <div class="project">
+      <span>🤖</span>
+      <h3>JARVIS EDSON</h3>
+      <p>Projeto de assistente inteligente.</p>
+    </div>
+
+    <div class="project">
+      <span>🎵</span>
+      <h3>EDSON MÚSICA</h3>
+      <p>Projeto dedicado à música.</p>
+    </div>
+  </div>
 </section>
 
 <section id="redes">
- <h2>Encontra-me nas redes</h2>
- <div class="card">
-  <a class="social" href="https://www.tiktok.com/@edsonvyron004">TikTok @edsonvyron004</a>
- </div>
+  <div class="section-title">
+    <h2>Encontra-me</h2>
+    <p>Acompanha os meus conteúdos e projetos</p>
+  </div>
+
+  <div class="socials">
+    <a href="https://www.tiktok.com/@edsonvyron004"
+       target="_blank" rel="noopener">TikTok</a>
+
+    <a href="https://github.com/edsonirchate004-dotcom"
+       target="_blank" rel="noopener">GitHub</a>
+  </div>
 </section>
+
 </main>
 
 <footer>
- <p>© 2026 EDSON VYRON IRCHATE</p>
- <p>Todos os direitos reservados.</p>
+  <p>👑 <strong>EDSON VYRON IRCHATE</strong></p>
+  <p>© 2026 · Todos os direitos reservados.</p>
+  <p>Website oficial</p>
 </footer>
+
 </body>
 </html>
